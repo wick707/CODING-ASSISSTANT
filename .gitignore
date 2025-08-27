@@ -1,0 +1,6 @@
+# Environment variables
+.env
+
+# Other things to ignore
+node_modules/
+__pycache__/
